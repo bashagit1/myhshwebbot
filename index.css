@@ -1,0 +1,16 @@
+/* Minimal base styles for the app - Tailwind loaded via CDN in index.html */
+:root {
+  --sans: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+html, body, #root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Ensure images inside avatar placeholders don't overflow */
+img { max-width: 100%; display: block; }
